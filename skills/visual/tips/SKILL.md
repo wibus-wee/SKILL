@@ -31,26 +31,51 @@ pass.
 | Technique | File | Applies when you are |
 | --- | --- | --- |
 | Active Navigation Item | [active-navigation-item.prompt.md](./active-navigation-item.prompt.md) | 实现侧边栏或导航列表的 active state |
-| Concentric Border Radius | [concentric-border-radius.prompt.md](./concentric-border-radius.prompt.md) | 实现嵌套卡片、按钮、输入框、图片或选中态背景 |
+| Ai Image Progressive Reveal | [ai-image-progressive-reveal.prompt.md](./ai-image-progressive-reveal.prompt.md) | 为 AI 生成图片实现加载与揭示（reveal）过程 |
+| Ascii Dither Halftone | [ascii-dither-halftone.prompt.md](./ascii-dither-halftone.prompt.md) | 实现一个 ASCII 渲染或抖动（dither）效果：把图像、视频或界面元素转成字符网格或网点纹理 |
+| Book Card Physical Metaphor | [book-card-physical-metaphor.prompt.md](./book-card-physical-metaphor.prompt.md) | 实现一个"书本卡片"（book card）效果：卡片在 hover 或激活时像一本实体书被拿起、倾斜、翻开，书脊、书页侧面、封面光泽随之显现 |
+| Cascade Menu Geometry | [cascade-menu-geometry.prompt.md](./cascade-menu-geometry.prompt.md) | 实现级联菜单（cascade menu / nested submenu）：指针悬停在父菜单项上，子菜单从侧边展开，用户斜向移动指针进入子菜单 |
+| Choice Control Semantics | [choice-control-semantics.prompt.md](./choice-control-semantics.prompt.md) | 为表单或设置界面选择选择类控件：radio、checkbox、switch、segmented control，或在审查既有界面的控件使用 |
+| Cjk Latin Typography | [cjk-latin-typography.prompt.md](./cjk-latin-typography.prompt.md) | 排版或审查中西文混排文本：CJK（中日韩）字符与拉丁字母、数字、标点共处的段落 |
+| Concentric Border Radius | [concentric-border-radius.prompt.md](./concentric-border-radius.prompt.md) | 实现嵌套卡片、按钮、输入框、图片或选中态背景——任何内外形状平行嵌套、角部相互呼应的场景 |
+| Continuous Corner Geometry | [continuous-corner-geometry.prompt.md](./continuous-corner-geometry.prompt.md) | 实现产品界面中的圆角系统：卡片、按钮、图标底板、嵌套容器——尤其是当设计目标指向"连续曲率"的高级感（Apple 风格的 squircle、平滑圆角） |
+| Delete Animation Neighbors | [delete-animation-neighbors.prompt.md](./delete-animation-neighbors.prompt.md) | 实现列表、网格或消息流中的删除动画 |
+| Drag Direct Manipulation | [drag-direct-manipulation.prompt.md](./drag-direct-manipulation.prompt.md) | 实现拖拽交互：排序、拖放文件、拖动卡片、slider、可拖动的浮层 |
+| Easing Motion Tokens | [easing-motion-tokens.prompt.md](./easing-motion-tokens.prompt.md) | 为一个产品建立或整顿动效体系 |
 | Editing Discipline | [editing-discipline.prompt.md](./editing-discipline.prompt.md) | 审查 UI 文案、说明文字、错误信息和文档 |
+| Empty State Design | [empty-state-design.prompt.md](./empty-state-design.prompt.md) | 设计或审查一个空状态（empty state）：列表无数据、搜索无结果、新用户首次进入、内容被清空 |
 | Figure Ground | [figure-ground.prompt.md](./figure-ground.prompt.md) | 审查信息分组、卡片、浮层、分割线和背景层级 |
-| Hanging Punctuation | [hanging-punctuation.prompt.md](./hanging-punctuation.prompt.md) | 实现左对齐/右对齐文本、引用块、列表、表格或标题 |
-| Hover Card Menu | [hover-card-menu.prompt.md](./hover-card-menu.prompt.md) | 实现 hover card、hover menu、tooltip 或 flyout |
-| Nested Actions | [nested-actions.prompt.md](./nested-actions.prompt.md) | 实现一个整行/整卡可点击，同时内部还有 secondary action 的组件 |
-| Optical Density | [optical-density.prompt.md](./optical-density.prompt.md) | 审查组件密度 |
-| Pill Button | [pill-button.prompt.md](./pill-button.prompt.md) | 实现或审查一个“胶囊按钮”（pill button） |
+| Hanging Punctuation | [hanging-punctuation.prompt.md](./hanging-punctuation.prompt.md) | 实现左对齐/右对齐文本、引用块、列表、表格或标题，并审查其边缘对齐质量 |
+| Holo Card Material | [holo-card-material.prompt.md](./holo-card-material.prompt.md) | 实现一张"全息闪卡"（holo card）：卡面随指针移动呈现彩虹般的虹彩流动与镜面高光，语言来自实体收藏卡（宝可梦闪卡、球星卡）与游戏 UI |
+| Hover Card Menu | [hover-card-menu.prompt.md](./hover-card-menu.prompt.md) | 实现 hover card、hover menu、tooltip 或 flyout：指针从 trigger 移向浮动的二维 panel |
+| Hover Intent Hysteresis | [hover-intent-hysteresis.prompt.md](./hover-intent-hysteresis.prompt.md) | 实现或审查 hover 触发的展开行为——tooltip、mega menu、悬停卡片、悬浮操作列 |
+| Liquid Glass Material | [liquid-glass-material.prompt.md](./liquid-glass-material.prompt.md) | 实现或审查一个“液态玻璃”（liquid glass）材质效果——Apple 2025 年设计系统带火的半透明折射质感 |
+| Loading State Mental Model | [loading-state-mental-model.prompt.md](./loading-state-mental-model.prompt.md) | 设计或实现一个加载状态：点击后等待服务端响应、页面/区块初次取数、提交表单、上传文件、生成内容 |
+| Message Bubble Materiality | [message-bubble-materiality.prompt.md](./message-bubble-materiality.prompt.md) | 设计或实现聊天气泡（message bubble）及其动效：发送、接收、状态变化、进入列表 |
+| Mobile Web Platform Details | [mobile-web-platform-details.prompt.md](./mobile-web-platform-details.prompt.md) | 实现或审查一个必须在移动浏览器（尤其是 iOS Safari / PWA）上正常工作的页面 |
+| Nested Actions | [nested-actions.prompt.md](./nested-actions.prompt.md) | 实现一个整行/整卡可点击、同时内部还有 secondary action 的组件 |
+| Object Continuity Transition | [object-continuity-transition.prompt.md](./object-continuity-transition.prompt.md) | 实现页面或视图之间的过渡：列表点进详情、缩略图放大成 lightbox、卡片展开成面板、路由切换 |
+| Optical Density | [optical-density.prompt.md](./optical-density.prompt.md) | 审查组件密度：按钮、输入框、列表项、卡片内部的间距是否"看起来一致" |
+| Overlay Modality Choice | [overlay-modality-choice.prompt.md](./overlay-modality-choice.prompt.md) | 为一段内容或流程选择覆盖层形态：modal dialog、popover、sheet、drawer、或非模态面板，或在审查现有界面的覆盖层使用 |
+| Pill Button | [pill-button.prompt.md](./pill-button.prompt.md) | 实现或审查一个"胶囊按钮"（pill button） |
 | Progressive Disclosure | [progressive-disclosure.prompt.md](./progressive-disclosure.prompt.md) | 设计复杂表单、设置页、开发工具或仪表盘 |
+| Ring Card Depth Of Field | [ring-card-depth-of-field.prompt.md](./ring-card-depth-of-field.prompt.md) | 实现一个"环形卡片"（ring card）效果：多张卡片围绕一个虚拟圆环排布、可旋转切换，中央卡片清晰、两侧卡片退入景深，常伴随玻璃质感与色散边缘 |
+| Scroll Driven Card Motion | [scroll-driven-card-motion.prompt.md](./scroll-driven-card-motion.prompt.md) | 实现滚动驱动的卡片动效：列表项随滚动进入/离开视口时位移、缩放或显现，卡片在滚动中与视口产生空间映射关系（sticky 堆叠、视差、进度联动） |
 | Scrollable UI | [scrollable-ui.prompt.md](./scrollable-ui.prompt.md) | 实现横向滚动 tabs 或 chip list |
 | Shape Continuity | [shape-continuity.prompt.md](./shape-continuity.prompt.md) | 实现 tab 与 panel、popover 与 anchor、菜单与 trigger 相连的形状 |
+| Shockwave Halo Compositing | [shockwave-halo-compositing.prompt.md](./shockwave-halo-compositing.prompt.md) | 实现一个"冲击波光晕"效果：从某个事件中心扩散出一圈环形波前，沿途扭曲背景、带出色散边缘，常见于点击反馈、音浪可视化、转场冲击 |
 | Sidebar Toggle Stability | [sidebar-toggle-stability.prompt.md](./sidebar-toggle-stability.prompt.md) | 实现可折叠 sidebar、app shell、动态 tabs 或面板宽度动画 |
 | Simultaneous Contrast | [simultaneous-contrast.prompt.md](./simultaneous-contrast.prompt.md) | 实现颜色系统、selected state、badge、chart 或 syntax highlight |
+| Skeuomorphic Button Layers | [skeuomorphic-button-layers.prompt.md](./skeuomorphic-button-layers.prompt.md) | 实现一个拟物（skeuomorphic）按钮：有真实材质感的立体制件——塑料、金属、橡胶或玻璃——按下时有明确的机械行程 |
 | Slot Frame | [slot-frame.prompt.md](./slot-frame.prompt.md) | 实现一个包含图标/avatar/dot 和多行文字的提示框、按钮或列表项 |
 | Spatial Constancy | [spatial-constancy.prompt.md](./spatial-constancy.prompt.md) | 实现布局动画、展开收起、删除插入、tab 切换或拖拽排序 |
 | Stop Hiding Close Buttons Behind Hover | [stop-hiding-close-buttons-behind-hover.prompt.md](./stop-hiding-close-buttons-behind-hover.prompt.md) | 实现 tab close、列表删除、卡片 dismiss 或其他 destructive action |
+| Toast Notification Attention | [toast-notification-attention.prompt.md](./toast-notification-attention.prompt.md) | 为系统反馈选择通知形态：toast、banner、inline message、或系统级 notification，或在审查反馈系统的使用 |
 | Typo Metric | [typo-metric.prompt.md](./typo-metric.prompt.md) | 处理文字与图标、按钮、输入框或卡片边缘的对齐 |
 | Visual Center | [visual-center.prompt.md](./visual-center.prompt.md) | 居中三角形播放键、箭头、图标、数字、圆形按钮或容器内容 |
 | Visual Weight | [visual-weight.prompt.md](./visual-weight.prompt.md) | 平衡页面或组件构图 |
 | White Space As Structure | [white-space-as-structure.prompt.md](./white-space-as-structure.prompt.md) | 审查页面密度和层级 |
+| Wiki Information Architecture | [wiki-information-architecture.prompt.md](./wiki-information-architecture.prompt.md) | 设计或审查一个 wiki/知识库类站点的布局与导航系统 |
 
 ## Adding a tip
 
