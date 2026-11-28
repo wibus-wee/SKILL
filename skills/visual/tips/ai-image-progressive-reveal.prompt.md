@@ -8,8 +8,6 @@ keywords:
   - loading noise
   - generation visualization
 ---
-# AI Image Progressive Reveal Prompt
-
 你正在为 AI 生成图片实现加载与揭示（reveal）过程。生成可能持续数秒到几十秒，用户盯着画布等待。不要只放一个 spinner；目标是用渐进揭示把“等待”转化为“生成过程的可视化”，同时严格控制视觉噪声，不让 loading 本身成为干扰。
 
 ## 理论根基

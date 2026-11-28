@@ -103,4 +103,4 @@ button > :last-child {
 
 不要通过硬编码像素、按具体文案调整、或只针对某一种图标位置写特例来"修复"；必须使用这套可组合的数学模型。
 
-图标的视觉尺寸修正（viewBox 留白）与 slot/首行对齐的更一般几何参见 SlotFrame.prompt.md；本篇的 `1lh`/`1cap` 补偿逻辑与那篇同源。
+图标的视觉尺寸修正（viewBox 留白）与 slot/首行对齐的更一般几何参见 slot-frame.prompt.md；本篇的 `1lh`/`1cap` 补偿逻辑与那篇同源。

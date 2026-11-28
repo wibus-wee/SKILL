@@ -9,8 +9,6 @@ keywords:
   - retro rendering
   - shader texture
 ---
-# ASCII / Dither Halftone Prompt
-
 你正在实现一个 ASCII 渲染或抖动（dither）效果：把图像、视频或界面元素转成字符网格或网点纹理。这套语言有两个真实的祖先——印刷网目版（halftone）与早期字符终端/位图显示——执行的可信度取决于你理解它们各自解决的是什么问题，而不是把"像素化复古"当成一种随便的滤镜。
 
 ## 理论根基

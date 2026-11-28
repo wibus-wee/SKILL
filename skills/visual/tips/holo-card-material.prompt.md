@@ -9,8 +9,6 @@ keywords:
   - specular highlight
   - holographic
 ---
-# Holo Card Material Prompt
-
 你正在实现一张"全息闪卡"（holo card）：卡面随指针移动呈现彩虹般的虹彩流动与镜面高光，语言来自实体收藏卡（宝可梦闪卡、球星卡）与游戏 UI。这不是装饰渐变，而是一套材质渲染配方——可信度取决于你是否遵守真实箔面（foil）的光学行为。
 
 ## 理论根基

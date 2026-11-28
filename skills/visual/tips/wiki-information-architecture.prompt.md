@@ -9,8 +9,6 @@ keywords:
   - docs layout
   - sidebar hierarchy
 ---
-# Wiki Information Architecture Prompt
-
 你正在设计或审查一个 wiki/知识库类站点的布局与导航系统。先明确一点：这是信息架构（Information Architecture）问题，不是视觉技巧问题。配色、阴影、圆角在这里都是次要变量；决定成败的是用户能否回答三个寻路（wayfinding）问题——我在哪、我能去哪、我怎么回去。视觉执行服务于这三个问题的回答效率。
 
 ## 理论根基

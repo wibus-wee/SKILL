@@ -8,8 +8,6 @@ keywords:
   - tactile button
   - cmf design
 ---
-# Skeuomorphic Button Layers Prompt
-
 你正在实现一个拟物（skeuomorphic）按钮：有真实材质感的立体制件——塑料、金属、橡胶或玻璃——按下时有明确的机械行程。拟物不是怀旧皮肤，它是工业设计 CMF（Color-Material-Finish）语言在屏幕上的转译；可信度完全取决于分层材质结构是否符合一个真实物体在单一光源下的行为。
 
 ## 理论根基

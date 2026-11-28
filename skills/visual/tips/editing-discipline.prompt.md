@@ -9,8 +9,6 @@ keywords:
   - capitalization
   - localization
 ---
-# Editing Discipline Prompt
-
 你正在审查 UI 文案、说明文字、错误信息和文档。微排版细节会直接影响产品可信度和可读性。文案不是界面的填充物——在大多数任务流中，文案就是界面本身；用户对产品的信任建立在每一个标点、每一处大小写的一致性上，崩塌也是。
 
 ## 理论根基

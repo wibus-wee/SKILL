@@ -8,8 +8,6 @@ keywords:
   - visual spacing
   - half leading
 ---
-# Optical Density Prompt
-
 你正在审查组件密度：按钮、输入框、列表项、卡片内部的间距是否"看起来一致"。核心立场：相同 spacing token 在不同方向上、不同内容类型之间，不一定产生相同的视觉间距。token 是工程约束，视觉密度是知觉结果；两者冲突时以知觉为准——因为用户看到的是光，不是 token。
 
 ## 理论根基

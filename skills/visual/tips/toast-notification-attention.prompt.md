@@ -9,8 +9,6 @@ keywords:
   - feedback interruption
   - attention semantics
 ---
-# Toast vs Notification Attention Semantics Prompt
-
 你正在为系统反馈选择通知形态：toast、banner、inline message、或系统级 notification，或在审查反馈系统的使用。不要按“显不显眼”选择；每种形态编码一种**注意语义**——它声明这条信息值不值得打断用户，以及用户需要做什么。选错的代价是双向的：弱化的反馈被忽略，强化的反馈训练用户忽略一切。覆盖层形态（dialog/sheet 等）的选型不在本篇，参见 overlay-modality-choice.prompt.md。
 
 ## 理论根基

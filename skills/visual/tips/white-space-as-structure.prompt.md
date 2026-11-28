@@ -8,8 +8,6 @@ keywords:
   - layout density
   - negative space
 ---
-# White Space as Structure Prompt
-
 你正在审查页面密度和层级。不要把 whitespace 当作"没用完的空间"；它是分组、节奏和层级的结构材料。留白不是设计的剩余物，而是设计的手段——它与边框、色彩一样承担组织信息的功能，且在大多数时候是更安静、更便宜的那一种。
 
 ## 理论根基

@@ -9,8 +9,6 @@ keywords:
   - form control semantics
   - control selection
 ---
-# Choice Control Semantics Prompt
-
 你正在为表单或设置界面选择选择类控件：radio、checkbox、switch、segmented control，或在审查既有界面的控件使用。不要按“哪个好看”选择；每种控件携带一套**语义契约**——关于选项关系、生效时机、可逆性——选错控件就是向用户撒谎。
 
 ## 理论根基
