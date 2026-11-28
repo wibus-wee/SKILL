@@ -31,6 +31,7 @@ These skills are focused on visual design, including prompts for text-safe backg
 | --- | --- |
 | [Text-Safe Background Prompts](./skills/visual/text-safe-background-prompts) [^lumno] | A skill for creating text-safe background prompts, with naming schemes and theme groups. |
 | [Premium Abstract Background](./skills/visual/premium-abstract-background) | A skill for generating reusable prompts for premium minimalist 3D abstract backgrounds, with controlled text-safe areas and high-end aesthetics. |
+| [Tips](./skills/visual/tips) | A collection of design prompts for UI implementation and review, covering perception, interaction geometry, state feedback, and material craft. |
 
 ## Others
 
