@@ -1,5 +1,16 @@
-# Color Scale Engineering Prompt
-
+---
+title: Color Scale Engineering
+description: "你正在构建设计系统的色阶（color scale/ramp）、把品牌色接入界面 token、或用 oklch()/color-mix() 生成一族可计算的色阶。"
+keywords:
+  - color scale
+  - oklch
+  - hue shifting
+  - color ramp
+  - chroma
+  - brand color
+  - color tokens
+  - color-mix
+---
 你正在构建设计系统的色阶（color scale/ramp）、把品牌色接入界面 token、或用 oklch()/color-mix() 生成一族可计算的色阶。不要把同一个 hsl 的 lightness 线性拉开当作色阶——HSL 的 lightness 是几何构造而非知觉量，这样做出来的色阶在知觉上是断层的、脏的、不可用的。
 
 ## 理论根基

@@ -1,3 +1,14 @@
+---
+title: Loading State Mental Model
+description: "你正在设计或实现一个加载状态：点击后等待服务端响应、页面/区块初次取数、提交表单、上传文件、生成内容。"
+keywords:
+  - loading state
+  - spinner
+  - skeleton
+  - progress feedback
+  - perceived performance
+  - pending ui
+---
 你正在设计或实现一个加载状态：点击后等待服务端响应、页面/区块初次取数、提交表单、上传文件、生成内容。不要凭惯性放一个 spinner；你的真正任务不是"告诉用户正在加载"，而是管理用户在这段等待中的 mental model：发生了什么、还要多久、结果会落在哪、我的操作是否生效了。
 
 ## 理论根基

@@ -1,3 +1,14 @@
+---
+title: Scrollable UI
+description: "你正在实现横向滚动 tabs 或 chip list。"
+keywords:
+  - horizontal scroll
+  - tabs overflow
+  - chip list
+  - edge fade
+  - scroll buttons
+  - scrollbar hiding
+---
 你正在实现横向滚动 tabs 或 chip list。不要简单地隐藏 scrollbar——隐藏 scrollbar 不等于隐藏 overflow，滚动容器在隐藏了唯一原生线索之后，必须用人造的视觉线索重新回答两个问题：哪里还有内容、当前是否到底。
 
 ## 理论根基

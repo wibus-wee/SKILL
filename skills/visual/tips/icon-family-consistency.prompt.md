@@ -1,5 +1,15 @@
-# Icon Family Consistency Prompt
-
+---
+title: Icon Family Consistency
+description: "你正在绘制、采购、审查或落地一整套图标（icon set/family）。"
+keywords:
+  - icon set
+  - keyline
+  - stroke consistency
+  - optical correction
+  - icon grid
+  - icon scaling
+  - pixel alignment
+---
 你正在绘制、采购、审查或落地一整套图标（icon set/family）。不要把图标族的一致性理解为"每个图标单独好看"——一套图标是一个族群的制造公差问题：几十个形状必须在同一套公差带内生产出来，任何一个超差的零件都会在排列中显形。bounding box 等大不等于视觉等大，这是全部麻烦的源头。
 
 ## 理论根基

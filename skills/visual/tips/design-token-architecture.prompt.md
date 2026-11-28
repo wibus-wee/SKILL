@@ -1,3 +1,15 @@
+---
+title: Design Token Architecture
+description: "你正在设计或整顿产品的 design token 体系：色彩、间距、字号、阴影、动效的命名与分层。"
+keywords:
+  - design tokens
+  - semantic tokens
+  - primitive tokens
+  - token layers
+  - theming
+  - white label
+  - token naming
+---
 你正在设计或整顿产品的 design token 体系：色彩、间距、字号、阴影、动效的命名与分层。token 系统的难点不是起名，而是分层契约——什么该被语义层吸收、什么该留在原始层，决定了日后换肤、暗色模式、品牌白标的成本是改一个文件还是改整个代码库。
 
 ## 理论根基

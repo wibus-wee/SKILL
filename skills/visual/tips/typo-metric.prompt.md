@@ -1,5 +1,15 @@
-# Typo Metric Prompt
-
+---
+title: Typo Metric
+description: "你正在处理文字与图标、按钮、输入框或卡片边缘的对齐。"
+keywords:
+  - font metrics
+  - cap height
+  - x height
+  - half leading
+  - text alignment
+  - line box
+  - glyph bounds
+---
 你正在处理文字与图标、按钮、输入框或卡片边缘的对齐。不要把 font-size、line-height、content box 当成字形本身的视觉边界。字体排印的一切对齐事故，根源都是把"排版坐标系"误当成了"知觉坐标系"——本篇提供两套坐标系之间的换算体系。
 
 本篇管拉丁字形度量；CJK 字身框与中西文混排问题参见 cjk-latin-typography.prompt.md。

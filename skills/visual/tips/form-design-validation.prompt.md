@@ -1,3 +1,15 @@
+---
+title: Form Design Validation
+description: "你正在设计或审查表单界面：注册、结账、设置、数据录入——任何\"用户替系统干活\"的场景。"
+keywords:
+  - form design
+  - validation timing
+  - error message
+  - input tolerance
+  - autocomplete
+  - inputmode
+  - form errors
+---
 你正在设计或审查表单界面：注册、结账、设置、数据录入——任何"用户替系统干活"的场景。不要把表单当作字段的整齐排列；表单本质上是一场谈判：用户付出时间、认知与隐私，换取系统完成某事。每一个字段都是一次索取，设计目标是在用户代价最小的前提下拿到正确的数据，而不是把输入框排成赏心悦目的网格。
 
 ## 理论根基

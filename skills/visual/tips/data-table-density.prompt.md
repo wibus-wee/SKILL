@@ -1,3 +1,15 @@
+---
+title: Data Table Density
+description: "你正在设计或审查数据表格：后台列表、财务报表、监控面板——任何以行与列承载结构化数据的界面。"
+keywords:
+  - data table
+  - tabular numbers
+  - column alignment
+  - truncation
+  - table density
+  - enterprise table
+  - sorting
+---
 你正在设计或审查数据表格：后台列表、财务报表、监控面板——任何以行与列承载结构化数据的界面。不要把表格当作"整齐排列的数据"；表格是一台比较的机器，用户来到表格前几乎只为一件事：跨行比较——找出最大的、最旧的、异常的那一行。每一列的对齐、每一寸密度、每一个排序状态，都在服务或破坏这唯一的任务。
 
 ## 理论根基

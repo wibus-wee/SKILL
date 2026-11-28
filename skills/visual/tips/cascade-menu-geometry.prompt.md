@@ -1,3 +1,14 @@
+---
+title: Cascade Menu Geometry
+description: "你正在实现级联菜单（cascade menu / nested submenu）：指针悬停在父菜单项上，子菜单从侧边展开，用户斜向移动指针进入子菜单。"
+keywords:
+  - cascade menu
+  - submenu
+  - nested menu
+  - safe triangle
+  - pointer path
+  - menu geometry
+---
 你正在实现级联菜单（cascade menu / nested submenu）：指针悬停在父菜单项上，子菜单从侧边展开，用户斜向移动指针进入子菜单。这是一个几何问题，不是计时问题——用 delay 猜测用户意图的方案从 macOS 和 Windows 95 时代起就是错的，正确解法在三十多年前就已存在。
 
 ## 理论根基

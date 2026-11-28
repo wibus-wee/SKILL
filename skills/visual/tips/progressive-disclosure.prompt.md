@@ -1,3 +1,13 @@
+---
+title: Progressive Disclosure
+description: "你正在设计复杂表单、设置页、开发工具或仪表盘。"
+keywords:
+  - progressive disclosure
+  - collapsible sections
+  - advanced options
+  - settings form
+  - accordion
+---
 你正在设计复杂表单、设置页、开发工具或仪表盘。不要把 progressive disclosure 理解成"把东西都藏起来"——它是信息的分期呈现，不是信息的削减；判断标准是用户在任何时刻都知道"我看到的是否是全部、其余的在哪、我为何需要它"。
 
 ## 理论根基

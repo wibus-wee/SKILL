@@ -1,5 +1,14 @@
-# Liquid Glass Material Prompt
-
+---
+title: Liquid Glass Material
+description: "你正在实现或审查一个“液态玻璃”（liquid glass）材质效果——Apple 2025 年设计系统带火的半透明折射质感。"
+keywords:
+  - liquid glass
+  - backdrop blur
+  - refraction
+  - dispersion
+  - translucent material
+  - glassmorphism
+---
 你正在实现或审查一个“液态玻璃”（liquid glass）材质效果——Apple 2025 年设计系统带火的半透明折射质感。不要只贴一层 `backdrop-filter: blur()` 就称之为玻璃；这种材质的说服力来自**多层光学行为的分工**：模糊、折射、色散、镜面高光各自解决一个感知问题，缺一层就退回“磨砂塑料”。
 
 ## 理论根基

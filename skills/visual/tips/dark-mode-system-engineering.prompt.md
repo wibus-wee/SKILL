@@ -1,3 +1,14 @@
+---
+title: Dark Mode System Engineering
+description: "你正在为一个已有浅色主题的产品实现暗色模式，或审查一个\"看起来差不多\"的暗色主题。"
+keywords:
+  - dark mode
+  - dark theme
+  - surface brightness
+  - halation
+  - elevation dark
+  - theme inversion
+---
 你正在为一个已有浅色主题的产品实现暗色模式，或审查一个"看起来差不多"的暗色主题。不要把暗色当作浅色的反色或"把背景调黑"；暗色模式是整套视觉参数——明度、饱和度、elevation、描边、素材——在新的物理环境下的重新推导。知觉机制底层参见 simultaneous-contrast.prompt.md；本篇负责把它工程化为完整的转换纪律。
 
 ## 理论根基

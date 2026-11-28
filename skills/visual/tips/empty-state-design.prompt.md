@@ -1,5 +1,14 @@
-# Empty State Design Prompt
-
+---
+title: Empty State Design
+description: "你正在设计或审查一个空状态（empty state）：列表无数据、搜索无结果、新用户首次进入、内容被清空。"
+keywords:
+  - empty state
+  - zero data
+  - no results
+  - first run
+  - blank slate
+  - onboarding
+---
 你正在设计或审查一个空状态（empty state）：列表无数据、搜索无结果、新用户首次进入、内容被清空。不要把它当作“补一张插画”的装饰任务；空状态是信息设计问题——容器里本应存在的信息缺席了，你必须回答用户此刻的三个问题：**我在哪、为什么没有、接下来做什么**。
 
 ## 理论根基

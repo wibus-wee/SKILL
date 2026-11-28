@@ -1,5 +1,15 @@
-# Content Image Governance Prompt
-
+---
+title: Content Image Governance
+description: "你正在处理界面中来源不可控的图像：用户上传头像/封面、图库配图、第三方内容缩略图。"
+keywords:
+  - duotone
+  - image treatment
+  - color grade
+  - object-position
+  - ugc images
+  - scrim
+  - image cropping
+---
 你正在处理界面中来源不可控的图像：用户上传头像/封面、图库配图、第三方内容缩略图。这些图像是界面视觉噪声的最大来源——色温打架、曝光参差、构图随机，你的设计系统在它们面前失效。图像治理的目标是让不可控输入看起来像经过了统一的 art direction：不是把图变"好看"，而是让它们在同一个界面里彼此相容。
 
 ## 理论根基

@@ -1,5 +1,13 @@
-# Hover Intent Timing & Hysteresis Prompt
-
+---
+title: Hover Intent Hysteresis
+description: "你正在实现或审查 hover 触发的展开行为——tooltip、mega menu、悬停卡片、悬浮操作列。"
+keywords:
+  - hover intent
+  - hover delay
+  - hysteresis
+  - tooltip timing
+  - passing through vs dwelling
+---
 你正在实现或审查 hover 触发的展开行为——tooltip、mega menu、悬停卡片、悬浮操作列。不要只看“鼠标进入就显示”是否正确；目标是在**时间维度**上区分用户意图：路过（passing through）与停留（dwelling）。指针的几何路径（斜穿 safe triangle）不在本篇范围，参见 hover-card-menu.prompt.md；本篇讲 delay、hysteresis 与目标干扰。
 
 ## 理论根基

@@ -1,5 +1,15 @@
-# Grain Noise Engineering Prompt
-
+---
+title: Grain Noise Engineering
+description: "你正在为界面添加噪点/grain 纹理：大面积渐变的抗色带处理、纯色表面的材质活化、或某种\"胶片感\"氛围。"
+keywords:
+  - grain
+  - noise texture
+  - banding
+  - dithering
+  - gradient banding
+  - feturbulence
+  - film grain
+---
 你正在为界面添加噪点/grain 纹理：大面积渐变的抗色带处理、纯色表面的材质活化、或某种"胶片感"氛围。不要把噪点当作一种复古审美偏好随手撒上——噪点在工程上承担两个截然不同的职能，混淆二者必然用错剂量：一个职能失效，另一个职能过量。
 
 ## 理论根基

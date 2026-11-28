@@ -1,3 +1,15 @@
+---
+title: Elevation Shadow System
+description: "你正在实现产品界面中的阴影与 elevation 系统：卡片、弹层、下拉菜单、toast、floating action button 的投影。"
+keywords:
+  - elevation
+  - box shadow
+  - drop shadow
+  - z-axis
+  - light source
+  - shadow tokens
+  - neumorphism
+---
 你正在实现产品界面中的阴影与 elevation 系统：卡片、弹层、下拉菜单、toast、floating action button 的投影。不要把阴影当作"让元素好看一点"的装饰；阴影是 z 轴坐标系——它向用户报告元素离界面平面有多远，进而暗示它是否可交互、是否临时、是否会消失。整个产品的阴影必须像同一个太阳照出来的。
 
 ## 理论根基

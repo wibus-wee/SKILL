@@ -1,5 +1,15 @@
-# Focus Management Keyboard Prompt
-
+---
+title: Focus Management Keyboard
+description: "你正在实现或审查界面中的焦点（focus）行为：浮层开关、列表删除、路由切换、动态内容插入时的焦点去向。"
+keywords:
+  - focus management
+  - focus trap
+  - keyboard navigation
+  - roving tabindex
+  - focus visible
+  - inert
+  - focus loss
+---
 你正在实现或审查界面中的焦点（focus）行为：浮层开关、列表删除、路由切换、动态内容插入时的焦点去向。focus 是一个光标——它有位置、有历史、会丢失。浏览器只负责"有东西可聚焦时按 Tab 移动到下一个"；当聚焦元素消失、上下文切换时，focus 去哪是设计责任。你不做决定，浏览器替你做一个坏决定（focus 掉到 `<body>`，键盘用户被扔回页面起点）。
 
 ## 理论根基
