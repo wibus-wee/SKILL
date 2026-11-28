@@ -1,3 +1,13 @@
+---
+title: Slot Frame
+description: "你正在实现一个包含图标/avatar/dot 和多行文字的提示框、按钮或列表项。"
+keywords:
+  - icon text alignment
+  - list item layout
+  - avatar alignment
+  - first line centering
+  - flexbox alignment
+---
 你正在实现一个包含图标/avatar/dot 和多行文字的提示框、按钮或列表项。不要使用 `align-items: center` 作为默认答案——它把图标对齐到整个文本块的几何中心，而不是第一行文字；当文本折成两行以上，图标就沉到了第一行之下，视觉锚点随之丢失。SlotFrame 是一个通用 primitive：让 slot（图标、avatar、checkbox、radio、dot 等）、第一行文字以及容器边缘在任意尺寸下共享同一套视觉中心线。
 
 ## 理论根基

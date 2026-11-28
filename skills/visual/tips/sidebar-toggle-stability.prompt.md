@@ -1,3 +1,12 @@
+---
+title: Sidebar Toggle Stability
+description: "你正在实现可折叠 sidebar、app shell、动态 tabs 或面板宽度动画。"
+keywords:
+  - sidebar collapse
+  - toggle button stability
+  - layout shift
+  - control position memory
+---
 你正在实现可折叠 sidebar、app shell、动态 tabs 或面板宽度动画。控制按钮不能因为布局变化而跳动——toggle 是用户反复命中率最高的控件之一，它的位置稳定性直接决定折叠功能会被使用还是被回避。
 
 ## 理论根基

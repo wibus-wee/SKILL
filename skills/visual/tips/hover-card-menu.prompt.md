@@ -1,3 +1,15 @@
+---
+title: Hover Card Menu
+description: "你正在实现 hover card、hover menu、tooltip 或 flyout：指针从 trigger 移向浮动的二维 panel。"
+keywords:
+  - hover card
+  - hover menu
+  - tooltip
+  - flyout
+  - safe polygon
+  - pointer intent
+  - floating panel
+---
 你正在实现 hover card、hover menu、tooltip 或 flyout：指针从 trigger 移向浮动的二维 panel。不要使用 hide delay 掩盖 pointer 路径问题，也不要只实现静态 safe triangle——正确解是动态 safe pentagon / safe polygon。本篇只负责 trigger→panel 之间的二维几何构造；时间维度的意图判断（delay/hysteresis）参见 hover-intent-hysteresis.prompt.md，级联子菜单的路径几何参见 cascade-menu-geometry.prompt.md。
 
 ## 理论根基

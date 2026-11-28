@@ -1,3 +1,13 @@
+---
+title: Visual Weight
+description: "你正在平衡页面或组件构图。"
+keywords:
+  - visual weight
+  - composition balance
+  - optical balance
+  - layout asymmetry
+  - attention hierarchy
+---
 # Visual Weight Prompt
 
 你正在平衡页面或组件构图。不要用几何中心、等宽分布或相同面积判断平衡；要评估视觉重量（visual weight）。构图的平衡不是天平的平衡——它是知觉力的平衡，而知觉力的分布从来不服从坐标系。

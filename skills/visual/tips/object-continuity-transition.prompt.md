@@ -1,3 +1,13 @@
+---
+title: Object Continuity Transition
+description: "你正在实现页面或视图之间的过渡：列表点进详情、缩略图放大成 lightbox、卡片展开成面板、路由切换。"
+keywords:
+  - view transition
+  - shared element
+  - hero animation
+  - lightbox zoom
+  - object permanence
+---
 你正在实现页面或视图之间的过渡：列表点进详情、缩略图放大成 lightbox、卡片展开成面板、路由切换。不要把两个视图当作互不相关的帧来淡入淡出；你的任务是维持 object permanence——让用户确信"详情里这张大图，就是刚才列表里那张缩略图"，是同一个对象在连续运动，而不是一个消失了、另一个凭空出现。
 
 ## 理论根基

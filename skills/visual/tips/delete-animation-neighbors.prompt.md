@@ -1,3 +1,13 @@
+---
+title: Delete Animation Neighbors
+description: "你正在实现列表、网格或消息流中的删除动画。"
+keywords:
+  - delete animation
+  - list removal
+  - sibling reflow
+  - exit animation
+  - layout shift
+---
 你正在实现列表、网格或消息流中的删除动画。不要把注意力全放在被删元素怎么消失上；删除动画的真正难点是剩下那些元素——邻座如何补位、何时补位、以什么节奏补位。被删元素的命运已注定，邻座的运动才决定用户是否还认得这个列表。
 
 ## 理论根基

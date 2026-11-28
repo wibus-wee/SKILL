@@ -1,3 +1,14 @@
+---
+title: Overlay Modality Choice
+description: "你正在为一段内容或流程选择覆盖层形态：modal dialog、popover、sheet、drawer、或非模态面板，或在审查现有界面的覆盖层使用。"
+keywords:
+  - modal vs popover
+  - drawer
+  - sheet
+  - dialog selection
+  - interruption cost
+  - modality
+---
 # Overlay Modality Choice Prompt
 
 你正在为一段内容或流程选择覆盖层形态：modal dialog、popover、sheet、drawer、或非模态面板，或在审查现有界面的覆盖层使用。不要按“空间够不够”或“哪个流行”选择；覆盖层的本质区别是**中断层级**——你把用户从原有上下文中拔出多深，以及他要付多少成本回来。通知类短暂反馈的选型不在本篇，参见 toast-notification-attention.prompt.md。

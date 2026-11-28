@@ -1,3 +1,13 @@
+---
+title: Concentric Border Radius
+description: "你正在实现嵌套卡片、按钮、输入框、图片或选中态背景——任何内外形状平行嵌套、角部相互呼应的场景。"
+keywords:
+  - nested border radius
+  - concentric corners
+  - rounded corners
+  - inset padding
+  - corner alignment
+---
 你正在实现嵌套卡片、按钮、输入框、图片或选中态背景——任何内外形状平行嵌套、角部相互呼应的场景。不要只检查 radius 数值是否相等；你的任务是判断内外圆角是否真正同心，以及在该场景下同心是否是正确的目标。
 
 ## 理论根基

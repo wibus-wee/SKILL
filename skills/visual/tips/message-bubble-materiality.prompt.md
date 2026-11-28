@@ -1,3 +1,13 @@
+---
+title: Message Bubble Materiality
+description: "你正在设计或实现聊天气泡（message bubble）及其动效：发送、接收、状态变化、进入列表。"
+keywords:
+  - chat bubble
+  - message list
+  - bubble animation
+  - send receive states
+  - messaging ui
+---
 你正在设计或实现聊天气泡（message bubble）及其动效：发送、接收、状态变化、进入列表。不要把气泡当作"一个圆角矩形加尾巴"的纯造型问题；气泡是有材质承诺的对象，它的形状、阴影、动效必须讲述同一种物质——材质与运动不一致时，用户说不出哪里不对，但会感到廉价。
 
 ## 理论根基

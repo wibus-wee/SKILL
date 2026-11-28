@@ -1,3 +1,12 @@
+---
+title: Active Navigation Item
+description: "你正在实现侧边栏或导航列表的 active state。"
+keywords:
+  - navigation active state
+  - sidebar selection
+  - indicator bar
+  - current page highlight
+---
 你正在实现侧边栏或导航列表的 active state。不要只用低对比背景或只改变 font weight——active state 的使命是让用户在一瞥之间回答"我在哪"，这是导航系统的方位感核心，不是装饰层级。
 
 ## 理论根基

@@ -1,3 +1,13 @@
+---
+title: Shockwave Halo Compositing
+description: "你正在实现一个\"冲击波光晕\"效果：从某个事件中心扩散出一圈环形波前，沿途扭曲背景、带出色散边缘，常见于点击反馈、音浪可视化、转场冲击。"
+keywords:
+  - shockwave ripple
+  - halo effect
+  - click feedback wave
+  - refraction ring
+  - chromatic edge
+---
 # Shockwave Halo Compositing Prompt
 
 你正在实现一个"冲击波光晕"效果：从某个事件中心扩散出一圈环形波前，沿途扭曲背景、带出色散边缘，常见于点击反馈、音浪可视化、转场冲击。这是 motion graphics 的合成配方——可信度取决于波的传播是否符合物理直觉，以及折射是否模拟了"波前是密度变化"这一事实。

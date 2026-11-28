@@ -1,3 +1,13 @@
+---
+title: Drag Direct Manipulation
+description: "你正在实现拖拽交互：排序、拖放文件、拖动卡片、slider、可拖动的浮层。"
+keywords:
+  - drag and drop
+  - direct manipulation
+  - sortable list
+  - slider drag
+  - drag feedback
+---
 你正在实现拖拽交互：排序、拖放文件、拖动卡片、slider、可拖动的浮层。direct manipulation（直接操作，Shneiderman 1983 提出）的核心承诺是"你抓住的就是对象本身"——一旦拖拽中对象滞后、跳变、或反馈缺席，这个承诺就破了，用户从"操纵物体"退回"操作机器"。
 
 ## 理论根基

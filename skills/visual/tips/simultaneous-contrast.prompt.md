@@ -1,3 +1,13 @@
+---
+title: Simultaneous Contrast
+description: "你正在实现颜色系统、selected state、badge、chart 或 syntax highlight。"
+keywords:
+  - color contrast
+  - dark theme
+  - selected state colors
+  - alpha blending
+  - simultaneous contrast
+---
 # Simultaneous Contrast Prompt
 
 你正在实现颜色系统、selected state、badge、chart 或 syntax highlight。不要把同一个颜色值在所有背景上视为同一种视觉颜色。颜色不是像素的属性，而是知觉的事件——同一个 hex 值在不同底色上是被眼睛读作不同的颜色的。
