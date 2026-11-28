@@ -37,18 +37,28 @@ pass.
 | Cascade Menu Geometry | [cascade-menu-geometry.prompt.md](./cascade-menu-geometry.prompt.md) | 实现级联菜单（cascade menu / nested submenu）：指针悬停在父菜单项上，子菜单从侧边展开，用户斜向移动指针进入子菜单 |
 | Choice Control Semantics | [choice-control-semantics.prompt.md](./choice-control-semantics.prompt.md) | 为表单或设置界面选择选择类控件：radio、checkbox、switch、segmented control，或在审查既有界面的控件使用 |
 | Cjk Latin Typography | [cjk-latin-typography.prompt.md](./cjk-latin-typography.prompt.md) | 排版或审查中西文混排文本：CJK（中日韩）字符与拉丁字母、数字、标点共处的段落 |
+| Color Scale Engineering | [color-scale-engineering.prompt.md](./color-scale-engineering.prompt.md) | 构建设计系统的色阶（color scale/ramp）、把品牌色接入界面 token、或用 oklch()/color-mix() 生成一族可计算的色阶 |
 | Concentric Border Radius | [concentric-border-radius.prompt.md](./concentric-border-radius.prompt.md) | 实现嵌套卡片、按钮、输入框、图片或选中态背景——任何内外形状平行嵌套、角部相互呼应的场景 |
+| Content Image Governance | [content-image-governance.prompt.md](./content-image-governance.prompt.md) | 处理界面中来源不可控的图像：用户上传头像/封面、图库配图、第三方内容缩略图 |
 | Continuous Corner Geometry | [continuous-corner-geometry.prompt.md](./continuous-corner-geometry.prompt.md) | 实现产品界面中的圆角系统：卡片、按钮、图标底板、嵌套容器——尤其是当设计目标指向"连续曲率"的高级感（Apple 风格的 squircle、平滑圆角） |
+| Dark Mode System Engineering | [dark-mode-system-engineering.prompt.md](./dark-mode-system-engineering.prompt.md) | 为一个已有浅色主题的产品实现暗色模式，或审查一个"看起来差不多"的暗色主题 |
+| Data Table Density | [data-table-density.prompt.md](./data-table-density.prompt.md) | 设计或审查数据表格：后台列表、财务报表、监控面板——任何以行与列承载结构化数据的界面 |
 | Delete Animation Neighbors | [delete-animation-neighbors.prompt.md](./delete-animation-neighbors.prompt.md) | 实现列表、网格或消息流中的删除动画 |
+| Design Token Architecture | [design-token-architecture.prompt.md](./design-token-architecture.prompt.md) | 设计或整顿产品的 design token 体系：色彩、间距、字号、阴影、动效的命名与分层 |
 | Drag Direct Manipulation | [drag-direct-manipulation.prompt.md](./drag-direct-manipulation.prompt.md) | 实现拖拽交互：排序、拖放文件、拖动卡片、slider、可拖动的浮层 |
 | Easing Motion Tokens | [easing-motion-tokens.prompt.md](./easing-motion-tokens.prompt.md) | 为一个产品建立或整顿动效体系 |
 | Editing Discipline | [editing-discipline.prompt.md](./editing-discipline.prompt.md) | 审查 UI 文案、说明文字、错误信息和文档 |
+| Elevation Shadow System | [elevation-shadow-system.prompt.md](./elevation-shadow-system.prompt.md) | 实现产品界面中的阴影与 elevation 系统：卡片、弹层、下拉菜单、toast、floating action button 的投影 |
 | Empty State Design | [empty-state-design.prompt.md](./empty-state-design.prompt.md) | 设计或审查一个空状态（empty state）：列表无数据、搜索无结果、新用户首次进入、内容被清空 |
 | Figure Ground | [figure-ground.prompt.md](./figure-ground.prompt.md) | 审查信息分组、卡片、浮层、分割线和背景层级 |
+| Focus Management Keyboard | [focus-management-keyboard.prompt.md](./focus-management-keyboard.prompt.md) | 实现或审查界面中的焦点（focus）行为：浮层开关、列表删除、路由切换、动态内容插入时的焦点去向 |
+| Form Design Validation | [form-design-validation.prompt.md](./form-design-validation.prompt.md) | 设计或审查表单界面：注册、结账、设置、数据录入——任何"用户替系统干活"的场景 |
+| Grain Noise Engineering | [grain-noise-engineering.prompt.md](./grain-noise-engineering.prompt.md) | 为界面添加噪点/grain 纹理：大面积渐变的抗色带处理、纯色表面的材质活化、或某种"胶片感"氛围 |
 | Hanging Punctuation | [hanging-punctuation.prompt.md](./hanging-punctuation.prompt.md) | 实现左对齐/右对齐文本、引用块、列表、表格或标题，并审查其边缘对齐质量 |
 | Holo Card Material | [holo-card-material.prompt.md](./holo-card-material.prompt.md) | 实现一张"全息闪卡"（holo card）：卡面随指针移动呈现彩虹般的虹彩流动与镜面高光，语言来自实体收藏卡（宝可梦闪卡、球星卡）与游戏 UI |
 | Hover Card Menu | [hover-card-menu.prompt.md](./hover-card-menu.prompt.md) | 实现 hover card、hover menu、tooltip 或 flyout：指针从 trigger 移向浮动的二维 panel |
 | Hover Intent Hysteresis | [hover-intent-hysteresis.prompt.md](./hover-intent-hysteresis.prompt.md) | 实现或审查 hover 触发的展开行为——tooltip、mega menu、悬停卡片、悬浮操作列 |
+| Icon Family Consistency | [icon-family-consistency.prompt.md](./icon-family-consistency.prompt.md) | 绘制、采购、审查或落地一整套图标（icon set/family） |
 | Liquid Glass Material | [liquid-glass-material.prompt.md](./liquid-glass-material.prompt.md) | 实现或审查一个“液态玻璃”（liquid glass）材质效果——Apple 2025 年设计系统带火的半透明折射质感 |
 | Loading State Mental Model | [loading-state-mental-model.prompt.md](./loading-state-mental-model.prompt.md) | 设计或实现一个加载状态：点击后等待服务端响应、页面/区块初次取数、提交表单、上传文件、生成内容 |
 | Message Bubble Materiality | [message-bubble-materiality.prompt.md](./message-bubble-materiality.prompt.md) | 设计或实现聊天气泡（message bubble）及其动效：发送、接收、状态变化、进入列表 |
@@ -69,6 +79,7 @@ pass.
 | Skeuomorphic Button Layers | [skeuomorphic-button-layers.prompt.md](./skeuomorphic-button-layers.prompt.md) | 实现一个拟物（skeuomorphic）按钮：有真实材质感的立体制件——塑料、金属、橡胶或玻璃——按下时有明确的机械行程 |
 | Slot Frame | [slot-frame.prompt.md](./slot-frame.prompt.md) | 实现一个包含图标/avatar/dot 和多行文字的提示框、按钮或列表项 |
 | Spatial Constancy | [spatial-constancy.prompt.md](./spatial-constancy.prompt.md) | 实现布局动画、展开收起、删除插入、tab 切换或拖拽排序 |
+| State Copywriting System | [state-copywriting-system.prompt.md](./state-copywriting-system.prompt.md) | 撰写或审查界面的状态文案：错误信息、空状态、加载提示、成功确认、按钮标签 |
 | Stop Hiding Close Buttons Behind Hover | [stop-hiding-close-buttons-behind-hover.prompt.md](./stop-hiding-close-buttons-behind-hover.prompt.md) | 实现 tab close、列表删除、卡片 dismiss 或其他 destructive action |
 | Toast Notification Attention | [toast-notification-attention.prompt.md](./toast-notification-attention.prompt.md) | 为系统反馈选择通知形态：toast、banner、inline message、或系统级 notification，或在审查反馈系统的使用 |
 | Typo Metric | [typo-metric.prompt.md](./typo-metric.prompt.md) | 处理文字与图标、按钮、输入框或卡片边缘的对齐 |
