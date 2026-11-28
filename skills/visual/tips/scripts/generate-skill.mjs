@@ -9,7 +9,7 @@
  *     description: one line, the trigger scene in the established form
  *                  "你正在<场景>" — the body usually repeats it as its opening
  *     keywords:    comma-separated lowercase English retrieval keywords;
- *                  they feed the SKILL.md description, so write them for
+ *                  they appear in the index table's Keywords column for
  *                  agent recall (component names, techniques, symptoms)
  * - body: the anti-pattern to reject, numbered rules, verification matrix.
  *
@@ -98,29 +98,12 @@ function mdCell(s) {
 }
 
 const indexRows = tips
-  .map(t => `| ${mdCell(t.title)} | [${t.file}](./${t.file}) | ${mdCell(t.description.replace(/^你正在/, '').replace(/[。\s]+$/, ''))} |`)
+  .map(t => `| ${mdCell(t.title)} | [${t.file}](./${t.file}) | ${mdCell(t.description.replace(/^你正在/, '').replace(/[。\s]+$/, ''))} | ${mdCell(t.keywords.join(', '))} |`)
   .join('\n');
-
-// Fold tip keywords into the skill description, skipping words already
-// implied by the fixed prefix so the description stays readable.
-function keywordsSentence() {
-  const fixed = 'implementing or auditing interface components and interactions';
-  const seen = new Set(fixed.split(/\s+/));
-  const collected = [];
-  for (const tip of tips) {
-    for (const kw of tip.keywords) {
-      const norm = kw.toLowerCase();
-      if (seen.has(norm)) continue;
-      seen.add(norm);
-      collected.push(norm);
-    }
-  }
-  return collected.join(', ');
-}
 
 const content = `---
 name: tips
-description: Implement or review UI details without trusting numeric equality as visual equality. Use when implementing or auditing interface components and interactions — ${keywordsSentence()} — and route to the matching tip file, which pairs design-perception rules with concrete verification requirements.
+description: Implement or review UI details without trusting numeric equality as visual equality. Use when implementing or auditing interface components and interactions — buttons, pills, navigation and sidebar states, tabs, scrollable lists, hover cards, tooltips, menus, popovers, modals, forms, typography and font metrics, CJK mixed text, icon alignment, spacing and density, colors and themes, layout animation, drag and drop, loading and empty states, destructive actions, notifications — and route to the matching tip file, which pairs design-perception rules with concrete verification requirements.
 ---
 
 # UI Implementation Tips
@@ -148,8 +131,8 @@ pass.
 
 ## Tips index
 
-| Technique | File | Applies when you are |
-| --- | --- | --- |
+| Technique | File | Applies when you are | Keywords |
+| --- | --- | --- | --- |
 ${indexRows}
 
 ## Adding a tip
@@ -169,9 +152,11 @@ ${indexRows}
    - \`description\`: the trigger scene in the established form
      \`你正在<场景>\`. It routes users to the tip, so name the concrete
      components or situations it governs.
-   - \`keywords\`: lowercase English retrieval keywords. They are folded into
-     the SKILL.md description, so write them for agent recall — component
-     names, techniques, symptoms — not as a summary of the tip.
+   - \`keywords\`: lowercase English retrieval keywords. They appear in the
+     index table's Keywords column, so write them for agent recall —
+     component names, techniques, symptoms — not as a summary of the tip.
+     The frontmatter description of SKILL.md is curated by hand; keywords
+     are not folded into it.
 3. Write the body in the established shape: opening trigger statement, the
    anti-pattern to reject, numbered rules, and a verification matrix. Include
    implementation math or code when the technique has one correct geometric
