@@ -1,3 +1,13 @@
+---
+title: Continuous Corner Geometry
+description: "你正在实现产品界面中的圆角系统：卡片、按钮、图标底板、嵌套容器——尤其是当设计目标指向\"连续曲率\"的高级感（Apple 风格的 squircle、平滑圆角）。"
+keywords:
+  - squircle
+  - continuous curvature
+  - corner radius system
+  - smooth corners
+  - curvature continuity
+---
 你正在实现产品界面中的圆角系统：卡片、按钮、图标底板、嵌套容器——尤其是当设计目标指向"连续曲率"的高级感（Apple 风格的 squircle、平滑圆角）。不要把圆角当作一个无关紧要的 radius 数值；圆角是曲率语言，角与角、内与外、形状与边框之间的几何关系决定产品的工艺感。
 
 ## 理论根基

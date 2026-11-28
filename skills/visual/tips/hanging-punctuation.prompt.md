@@ -1,3 +1,13 @@
+---
+title: Hanging Punctuation
+description: "你正在实现左对齐/右对齐文本、引用块、列表、表格或标题，并审查其边缘对齐质量。"
+keywords:
+  - hanging punctuation
+  - quote alignment
+  - list markers
+  - text edge alignment
+  - optical margin
+---
 # Hanging Punctuation Prompt
 
 你正在实现左对齐/右对齐文本、引用块、列表、表格或标题，并审查其边缘对齐质量。标点符号在字身框（em box）内带有侧向留白，标点的视觉墨迹比字母主体窄——如果机械地按字身框对齐，文本列的边缘在知觉上是锯齿状的。悬挂标点（hanging punctuation）的任务是让"视觉边缘"对齐，而不是让"字身框边缘"对齐。

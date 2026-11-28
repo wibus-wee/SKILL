@@ -1,3 +1,13 @@
+---
+title: Pill Button
+description: "你正在实现或审查一个\"胶囊按钮\"（pill button）。"
+keywords:
+  - pill button
+  - capsule button
+  - icon button spacing
+  - optical padding
+  - border radius padding
+---
 你正在实现或审查一个"胶囊按钮"（pill button）。不要只看数值 padding 是否相等；目标是让文字、图标和胶囊边缘之间呈现一致的视觉间距。这是一个光学几何问题：圆角端帽改变了 padding 的视觉含义，等值数值不等于等距观感，必须用数学模型把光学补偿变成可计算的、可组合的样式系统。
 
 ## 理论根基

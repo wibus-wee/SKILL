@@ -1,3 +1,13 @@
+---
+title: Nested Actions
+description: "你正在实现一个整行/整卡可点击、同时内部还有 secondary action 的组件。"
+keywords:
+  - nested interactive elements
+  - clickable card
+  - secondary action
+  - hit target
+  - nested buttons
+---
 你正在实现一个整行/整卡可点击、同时内部还有 secondary action 的组件。不要用视觉层级假装解决嵌套交互问题——这是 hit target 几何、focus 模型与语义正确性三层叠加的硬问题，视觉分层一层也替代不了。
 
 ## 理论根基

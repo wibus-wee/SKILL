@@ -1,3 +1,13 @@
+---
+title: Stop Hiding Close Buttons Behind Hover
+description: "你正在实现 tab close、列表删除、卡片 dismiss 或其他 destructive action。"
+keywords:
+  - close button visibility
+  - destructive action
+  - hover reveal
+  - accidental click
+  - tab close
+---
 你正在实现 tab close、列表删除、卡片 dismiss 或其他 destructive action。不要把 destructive action 默认藏在 hover 后面——这不是视觉简洁与功能密度的权衡问题，而是一个可证明的误操作机制。
 
 ## 理论根基

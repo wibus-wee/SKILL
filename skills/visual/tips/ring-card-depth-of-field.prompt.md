@@ -1,3 +1,14 @@
+---
+title: Ring Card Depth Of Field
+description: "你正在实现一个\"环形卡片\"（ring card）效果：多张卡片围绕一个虚拟圆环排布、可旋转切换，中央卡片清晰、两侧卡片退入景深，常伴随玻璃质感与色散边缘。"
+keywords:
+  - ring card
+  - circular carousel
+  - depth of field
+  - 3d rotation
+  - blur depth
+  - card orbit
+---
 # Ring Card Depth of Field Prompt
 
 你正在实现一个"环形卡片"（ring card）效果：多张卡片围绕一个虚拟圆环排布、可旋转切换，中央卡片清晰、两侧卡片退入景深，常伴随玻璃质感与色散边缘。这不是通用的布局模式，而是一套摄影与材质语言的配方——它的可信度取决于你是否像一台相机和一块真实玻璃那样行事。

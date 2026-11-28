@@ -1,3 +1,15 @@
+---
+title: Mobile Web Platform Details
+description: "你正在实现或审查一个必须在移动浏览器（尤其是 iOS Safari / PWA）上正常工作的页面。"
+keywords:
+  - mobile safari
+  - ios pwa
+  - viewport height
+  - safe area
+  - scroll bounce
+  - input zoom
+  - 100vh
+---
 # Mobile Web Platform Details Prompt
 
 你正在实现或审查一个必须在移动浏览器（尤其是 iOS Safari / PWA）上正常工作的页面。不要以桌面浏览器的行约为默认假设；移动端有一批**平台级行为**——视口高度、安全区、自动缩放、滚动回弹——它们不是 bug 而是平台刻意设计，绕不过去，只能顺应。以下是必须逐条核对的行为清单。

@@ -1,3 +1,13 @@
+---
+title: Scroll Driven Card Motion
+description: "你正在实现滚动驱动的卡片动效：列表项随滚动进入/离开视口时位移、缩放或显现，卡片在滚动中与视口产生空间映射关系（sticky 堆叠、视差、进度联动）。"
+keywords:
+  - scroll driven animation
+  - parallax
+  - sticky stacking
+  - scroll progress
+  - intersection observer
+---
 你正在实现滚动驱动的卡片动效：列表项随滚动进入/离开视口时位移、缩放或显现，卡片在滚动中与视口产生空间映射关系（sticky 堆叠、视差、进度联动）。不要用 IntersectionObserver + class 切换做"一次性播放入场动画"了事；滚动驱动的本质是让元素运动与滚动位置构成连续函数关系，而不是"到了就播一段固定动画"。
 
 ## 理论根基

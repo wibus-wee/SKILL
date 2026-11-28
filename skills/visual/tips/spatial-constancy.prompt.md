@@ -1,3 +1,13 @@
+---
+title: Spatial Constancy
+description: "你正在实现布局动画、展开收起、删除插入、tab 切换或拖拽排序。"
+keywords:
+  - layout animation
+  - expand collapse
+  - spatial memory
+  - reorder animation
+  - reduced motion
+---
 你正在实现布局动画、展开收起、删除插入、tab 切换或拖拽排序。首要目标是保持空间恒定性（spatial constancy），不是做华丽动画——动画在这里是维护空间关系的手段，其成败以用户的空间记忆是否被破坏来裁决。
 
 ## 理论根基

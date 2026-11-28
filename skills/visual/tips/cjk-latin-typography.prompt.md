@@ -1,3 +1,13 @@
+---
+title: CJK Latin Typography
+description: "你正在排版或审查中西文混排文本：CJK（中日韩）字符与拉丁字母、数字、标点共处的段落。"
+keywords:
+  - cjk typography
+  - mixed script
+  - latin chinese spacing
+  - punctuation compression
+  - line breaking
+---
 # CJK / Latin Typography Prompt
 
 你正在排版或审查中西文混排文本：CJK（中日韩）字符与拉丁字母、数字、标点共处的段落。中西文混排不是"两种字体各排各的"——它是一套关于字间空隙、标点挤压、行高与断行规则的字体排印（typography）纪律，错误不会在单个字符上暴露，而在段落肌理（texture）上累积成阅读疲劳。

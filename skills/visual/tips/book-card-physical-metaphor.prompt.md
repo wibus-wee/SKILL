@@ -1,3 +1,15 @@
+---
+title: Book Card Physical Metaphor
+description: "你正在实现一个\"书本卡片\"（book card）效果：卡片在 hover 或激活时像一本实体书被拿起、倾斜、翻开，书脊、书页侧面、封面光泽随之显现。"
+keywords:
+  - book card
+  - 3d hover
+  - spine
+  - page edges
+  - cover gloss
+  - physical metaphor
+  - transform perspective
+---
 # Book Card Physical Metaphor Prompt
 
 你正在实现一个"书本卡片"（book card）效果：卡片在 hover 或激活时像一本实体书被拿起、倾斜、翻开，书脊、书页侧面、封面光泽随之显现。这是一套物理隐喻配方——用户之所以"读懂"它，是因为层结构、光影和运动都服从实体书的几何约束，任何一层违反，隐喻立刻退化成普通 hover 放大。

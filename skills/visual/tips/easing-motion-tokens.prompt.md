@@ -1,3 +1,13 @@
+---
+title: Easing Motion Tokens
+description: "你正在为一个产品建立或整顿动效体系。"
+keywords:
+  - easing curves
+  - motion tokens
+  - animation duration
+  - cubic bezier
+  - design tokens for motion
+---
 你正在为一个产品建立或整顿动效体系。不要让每个开发临场挑一条 `ease` 或随手写 cubic-bezier；你的任务是把曲线和时长语义化为 motion tokens：每个 token 回答"这个运动在说什么"，而不是"这个运动看起来顺眼"。
 
 ## 理论根基

@@ -1,3 +1,13 @@
+---
+title: Shape Continuity
+description: "你正在实现 tab 与 panel、popover 与 anchor、菜单与 trigger 相连的形状。"
+keywords:
+  - tab panel connection
+  - popover anchor
+  - seamless corners
+  - merged outline
+  - shape continuity
+---
 # Shape Continuity Prompt
 
 你正在实现 tab 与 panel、popover 与 anchor、菜单与 trigger 相连的形状。不要让两个圆角矩形只是"靠近"；它们应该在接缝处形成连续轮廓——知觉上应被读作一个形状的生长，而非两个形状的相邻。

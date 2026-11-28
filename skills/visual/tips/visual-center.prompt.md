@@ -1,3 +1,13 @@
+---
+title: Visual Center
+description: "你正在居中三角形播放键、箭头、图标、数字、圆形按钮或容器内容。"
+keywords:
+  - optical centering
+  - play icon centering
+  - triangle compensation
+  - icon alignment
+  - visual center
+---
 # Visual Center Prompt
 
 你正在居中三角形播放键、箭头、图标、数字、圆形按钮或容器内容。不要默认 bounding box 的中心就是视觉中心。数学中心是坐标事实，视觉中心是知觉事实；居中这件事的服务对象是眼睛，所以凡两者不一致，必须以视觉中心为准。
